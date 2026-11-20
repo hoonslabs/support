@@ -310,6 +310,7 @@
 <!-- Language Toggle -->
 <div class="lang-bar">
   <button class="lang-btn active" onclick="setLang('en')" id="btn-en">English</button>
+  <button class="lang-btn" onclick="setLang('de')" id="btn-de">Deutsch</button>
   <button class="lang-btn" onclick="setLang('ja')" id="btn-ja">日本語</button>
   <button class="lang-btn" onclick="setLang('zh-Hant')" id="btn-zh-Hant">繁體中文</button>
 </div>
@@ -319,6 +320,7 @@
   <div class="logo-mark">📒</div>
   <h1>Briven</h1>
   <p class="subtitle" lang-block="en" id="hd-en">Support Center</p>
+  <p class="subtitle" lang-block="de" id="hd-de">Hilfe &amp; Support</p>
   <p class="subtitle" lang-block="ja" id="hd-ja">サポートセンター</p>
   <p class="subtitle" lang-block="zh-Hant" id="hd-zh-Hant">支援中心</p>
 </header>
@@ -350,7 +352,7 @@
       <span class="chevron">▼</span>
     </button>
     <div class="faq-a">
-      <p>English, Japanese, and Traditional Chinese. Briven follows your iPhone's language automatically; to use a different language just for Briven, go to <strong>iOS Settings → Apps → Briven → Language</strong>.</p><p>The default categories are created in the language you're using when you first set up the app. You can rename them anytime.</p>
+      <p>English, German, Japanese, and Traditional Chinese. Briven follows your iPhone's language automatically; to use a different language just for Briven, go to <strong>iOS Settings → Apps → Briven → Language</strong>.</p><p>The default categories are created in the language you're using when you first set up the app. You can rename them anytime.</p>
     </div>
   </div>
 
@@ -652,6 +654,334 @@
 </div><!-- /content-en -->
 
 <!-- ══════════════════════════════════════════════
+     GERMAN VERSION
+══════════════════════════════════════════════ -->
+<div lang-block="de" id="content-de">
+<main class="container">
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--moss-bg);">🚀</div>
+    <h2>Erste Schritte</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie richte ich Briven zum ersten Mal ein?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Wähle zuerst deine Währung – das ist der einzige Pflichtschritt. Danach kannst du optional deine Einnahmequellen und laufenden Abos hinzufügen; beides lässt sich überspringen und jederzeit später über die Übersicht ergänzen. Zum Schluss fragt Briven nach der Erlaubnis für Mitteilungen, um dich sanft an deinen Wochenrückblick zu erinnern.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Welche Sprachen unterstützt Briven?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Englisch, Deutsch, Japanisch und traditionelles Chinesisch. Briven folgt automatisch der Sprache deines iPhones; um nur für Briven eine andere Sprache zu verwenden, öffne <strong>iOS-Einstellungen → Apps → Briven → Sprache</strong>.</p><p>Die Standardkategorien werden in der Sprache angelegt, die du bei der ersten Einrichtung verwendest. Du kannst sie jederzeit umbenennen.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Kann ich meine Währung später ändern?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ja – unter <strong>Einstellungen → Währung</strong>. Briven rechnet keine Wechselkurse um: Alle vorhandenen Einträge werden unverändert in der neuen Währung angezeigt. Ändere sie also nur, wenn du versehentlich die falsche gewählt hast.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Kann ich eine CSV-Datei oder Kontoauszüge importieren?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Nein. Briven ist bewusst ein Haushaltsbuch zum selbst Eintragen – ohne Bankanbindung, ohne CSV- oder OFX-Import und ohne jede Kontoverknüpfung. Du trägst jede Einnahmequelle, jedes Abo und jede Ausgabe selbst ein.</p><div class="highlight">Das ist eine bewusste Entscheidung für deine Privatsphäre: Deine Bankzugangsdaten und dein Umsatzverlauf müssen nie deine Kontrolle verlassen.</div>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--sky-bg);">🧾</div>
+    <h2>Ausgaben &amp; Kategorien</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie erfasse ich eine Ausgabe?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Tippe in der Übersicht auf <strong>Ausgabe hinzufügen</strong> oder unter Buchungen auf <strong>+</strong>. Gib den Betrag und optional eine Notiz ein und wähle dann eine Kategorie – zuletzt genutzte Kategorien sind nur einen Tipp entfernt, und bei gleicher Notiz schlägt Briven die Kategorie vom letzten Mal vor. Die Zahlungsart merkt sich deine letzte Auswahl. Neue Kategorien oder Zahlungsarten kannst du direkt in diesem Bildschirm anlegen.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Kann ich eine Ausgabe hinzufügen, ohne die App erst zu öffnen?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ja. Füge das <strong>Briven</strong>-Widget zu deinem Home- oder Sperrbildschirm hinzu oder lege die Taste <strong>Ausgabe hinzufügen</strong> im Kontrollzentrum ab (ab iOS 18). Ein Tipp öffnet Briven direkt mit einer neuen Ausgabe. Die Widgets zeigen nie Beträge an. Ist die App-Sperre aktiv, entsperrst du zuerst.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Was sind Unterkategorien?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Einige Standardkategorien – Essen gehen, Mobilität, Shopping – haben je zwei Unterkategorien (z. B. Kaffee &amp; Cafés, Tanken). Du kannst auch zu jeder Hauptkategorie eigene anlegen. In Diagrammen und Berichten enthält die Summe einer Hauptkategorie automatisch die Ausgaben aller Unterkategorien; die Aufteilung nach Unterkategorie siehst du in deiner Buchungsliste.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Kann ich eine Kategorie löschen? Was passiert mit früheren Ausgaben?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ja – jede Kategorie, auch die Standardkategorien, lässt sich löschen oder bearbeiten. Frühere Ausgaben einer gelöschten Kategorie werden automatisch unter <strong>„Ohne Kategorie“</strong> zusammengefasst; sie werden nie zusammen mit der Kategorie gelöscht.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wofür sind Zahlungsarten da?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Damit kannst du festhalten, ob eine Ausgabe bar oder mit einer bestimmten Karte bezahlt wurde. Briven startet mit <strong>Bargeld</strong>; beliebig viele Karten fügst du unter <strong>Einstellungen → Zahlungsarten</strong> hinzu. Berichte und Buchungen zeigen eine Zwischensumme pro Zahlungsart.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--moss-bg);">💵</div>
+    <h2>Einnahmen &amp; Abos</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie füge ich mehrere Einnahmequellen hinzu?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Tippe in der Übersicht auf die Karte <strong>Einnahmen</strong>, um deine Einnahmequellen zu verwalten. Du kannst beliebig viele anlegen – etwa einen Hauptjob und einen Nebenjob –, jeweils mit eigenem Rhythmus (wöchentlich, monatlich, jährlich oder unregelmäßig) und optionaler Erinnerung am Zahltag.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Was bedeutet „unregelmäßige“ Einnahme?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Wähle <strong>Unregelmäßig</strong> für Einnahmen ohne festen Rhythmus oder Betrag, zum Beispiel Honorare als Freiberufler. Statt eines festen Betrags erfasst du jede Zahlung einzeln, sobald sie eingeht.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Ich habe den Job gewechselt – was mache ich mit der alten Einnahmequelle?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Schalte ihren Schalter <strong>Aktiv</strong> aus, statt sie zu löschen. So bleiben deine früheren Monatsberichte korrekt – Briven schreibt die Vergangenheit nie um, wenn sich deine Einnahmen ändern.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie viele Abos kann ich kostenlos verwalten?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Bis zu <strong>3 aktive Abos</strong> im kostenlosen Plan. Briven Lifetime hebt die Grenze auf.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Was passiert, wenn ein Abo teurer wird?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Erhöhe den Betrag im Bearbeiten-Bildschirm des Abos und speichere. Briven merkt sich den alten Preis, zeigt in deiner Abo-Liste <strong>„vorher X €“</strong> an und schickt dir eine Mitteilung. Außerdem erinnert dich Briven am Tag vor jeder Abbuchung.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--amber-bg);">📊</div>
+    <h2>Berichte</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie sehe ich meine Ausgaben für einen bestimmten Tag oder Zeitraum?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Tippe in der Übersicht auf die Karte <strong>Diesen Monat</strong>, um die Berichte zu öffnen. Tippe im Kalender auf ein Datum für einen einzelnen Tag oder ziehe darüber, um einen Zeitraum auszuwählen – Summe und Aufteilung nach Kategorie aktualisieren sich sofort. Tippe erneut auf dasselbe Datum, um zur Monatsansicht zurückzukehren.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Was sind die Budgetbalken in den Berichten?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Wenn du für eine Kategorie ein Monatsbudget festlegst, zeigen die Berichte in der Monatsansicht einen Fortschrittsbalken dafür – tippe auf den Balken, um das Budget zu ändern. Er wird orange, wenn du darüber liegst, und Briven benachrichtigt dich in dem Moment, in dem eine Ausgabe das Budget überschreitet.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Gibt es Wochen- oder Jahresberichte?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Wochen- und Jahresansicht, der Trend über 12 Monate und der vollständige Kategorievergleich gehören zu <strong>Briven Lifetime</strong>. Monatsansicht, Ausgabentempo und Verteilung nach Wochentag sind kostenlos.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--sky-bg);">☁️</div>
+    <h2>iCloud-Synchronisierung</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Synchronisiert Briven zwischen meinen Geräten?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ja, und zwar kostenlos. Briven nutzt Apples CloudKit – deine eigene private iCloud-Datenbank –, um deine Daten automatisch zwischen deinen iPhones zu synchronisieren, wenn du bei iCloud angemeldet bist. Kein Konto und kein Abo nötig.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Ich habe Briven neu installiert – wo sind meine Daten?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Wenn du bei iCloud angemeldet warst, kommen deine Daten automatisch aus deiner privaten iCloud zurück – gib der App nach dem ersten Start einen Moment Zeit. Ohne iCloud werden die Daten nur auf dem Gerät gespeichert und beim Löschen der App entfernt.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Werden meine Daten mit anderen geteilt, etwa mit meinem Partner?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Nein. Die iCloud-Synchronisierung in Briven ist nur für eine Person gedacht – sie hält deine eigenen Geräte synchron, nicht die Konten anderer. Es gibt keine gemeinsame oder Familien-Synchronisierung; jedes Budget bleibt privat.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--moss-bg);">🔒</div>
+    <h2>App-Sperre</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie aktiviere ich Face ID / Touch ID für Briven?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Öffne <strong>Einstellungen → Sicherheit</strong> und schalte <strong>Face ID</strong> (bzw. Touch ID) ein – standardmäßig ist es aus. Schlägt Face ID oder Touch ID fehl oder ist nicht eingerichtet, funktioniert dein Gerätecode als Alternative.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--amber-bg);">✨</div>
+    <h2>Briven Lifetime</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Ist Briven kostenlos?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ja. Unbegrenzt Ausgaben erfassen, Einnahmen, Abos (bis zu 3), Kategorien, Zahlungsarten, Widgets, iCloud-Synchronisierung und Monatsberichte sind alle kostenlos – ohne Werbung.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Was enthält Briven Lifetime?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Ein einmaliger Kauf – niemals ein Abo –, der Folgendes freischaltet:</p><ul><li>Unbegrenzte Sparziele – Einzahlungen erfassen, eine Frist setzen und sehen, wie viel du pro Monat sparen musst</li><li>Unbegrenzte Abo-Verwaltung</li><li>Wochen- und Jahresansicht in den Berichten sowie ein Ausgabentrend über 12 Monate</li><li>Ein vollständiger Vergleich jeder Kategorie mit dem Vorzeitraum</li><li>Ausgaben als CSV oder PDF exportieren</li></ul><p>Einmal zahlen, für immer behalten.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Öffne <strong>Einstellungen → Plan</strong> und tippe auf <strong>Käufe wiederherstellen</strong>. Verwende dieselbe Apple-ID, mit der du gekauft hast.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wie exportiere ich meine Daten?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Mit Briven Lifetime öffnest du <strong>Einstellungen → Daten exportieren</strong>, wählst einen Zeitraum sowie CSV oder PDF, tippst auf Exportieren und wählst, wo die Datei gespeichert oder geteilt werden soll. Exportiert werden nur Ausgaben.</p>
+    </div>
+  </div>
+
+  <div class="cat-header">
+    <div class="cat-icon" style="background:var(--sky-bg);">🔐</div>
+    <h2>Datenschutz &amp; Daten</h2>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Brauche ich ein Konto für Briven?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Nein – keine Registrierung, kein Login, keinerlei Konto. Briven funktioniert sofort, nachdem du deine Währung gewählt hast.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-q" onclick="toggle(this)">
+      Wo werden meine Finanzdaten gespeichert?
+      <span class="chevron">▼</span>
+    </button>
+    <div class="faq-a">
+      <p>Vollständig auf deinem Gerät und, wenn du angemeldet bist, optional in deinem eigenen privaten Apple-iCloud-Konto. Briven hat keinen Backend-Server, und der Entwickler kann nicht auf deine Einnahmen, Ausgaben oder Abos zugreifen. Details findest du in der <a href="../../privacy/briven/">Datenschutzerklärung</a>.</p>
+    </div>
+  </div>
+
+  <div class="contact-section">
+    <h2>Noch Fragen?</h2>
+    <p class="desc">Du findest die Antwort nicht? Schreib uns eine E-Mail, wir melden uns bei dir.</p>
+    <a href="mailto:hoons.labs@gmail.com" class="contact-btn">
+      📧 &nbsp;Support kontaktieren
+    </a>
+    <p class="response-note">Wir antworten innerhalb von 5 Werktagen.</p>
+  </div>
+
+</main>
+</div><!-- /content-de -->
+
+<!-- ══════════════════════════════════════════════
      JAPANESE VERSION
 ══════════════════════════════════════════════ -->
 <div lang-block="ja" id="content-ja">
@@ -678,7 +1008,7 @@
       <span class="chevron">▼</span>
     </button>
     <div class="faq-a">
-      <p>英語、日本語、繁体字中国語に対応しています。BrivenはiPhoneの言語設定に自動で合わせます。Brivenだけ別の言語で使いたい場合は、<strong>iOSの設定 → アプリ → Briven → 言語</strong>で変更できます。</p><p>標準のカテゴリは、最初に設定したときの言語で作成されます。名前はいつでも変更できます。</p>
+      <p>英語、ドイツ語、日本語、繁体字中国語に対応しています。BrivenはiPhoneの言語設定に自動で合わせます。Brivenだけ別の言語で使いたい場合は、<strong>iOSの設定 → アプリ → Briven → 言語</strong>で変更できます。</p><p>標準のカテゴリは、最初に設定したときの言語で作成されます。名前はいつでも変更できます。</p>
     </div>
   </div>
 
@@ -1006,7 +1336,7 @@
       <span class="chevron">▼</span>
     </button>
     <div class="faq-a">
-      <p>支援英文、日文與繁體中文。Briven 會自動依照 iPhone 的語言設定顯示；若只想讓 Briven 使用其他語言，請前往 <strong>iOS 設定 → App → Briven → 語言</strong>。</p><p>預設分類會以你第一次設定時的語言建立，之後隨時可以改名。</p>
+      <p>支援英文、德文、日文與繁體中文。Briven 會自動依照 iPhone 的語言設定顯示；若只想讓 Briven 使用其他語言，請前往 <strong>iOS 設定 → App → Briven → 語言</strong>。</p><p>預設分類會以你第一次設定時的語言建立，之後隨時可以改名。</p>
     </div>
   </div>
 
@@ -1319,7 +1649,7 @@
     btn.closest('.faq').classList.toggle('open');
   }
 
-  const LANGS = ['en','ja','zh-Hant'];
+  const LANGS = ['en','de','ja','zh-Hant'];
 
   function setLang(lang) {
     document.querySelectorAll('[lang-block]').forEach(el => {
@@ -1337,6 +1667,7 @@
     for (const raw of (navigator.languages || [navigator.language || 'en'])) {
       const l = raw.toLowerCase();
       if (l.startsWith('ja')) return 'ja';
+      if (l.startsWith('de')) return 'de';
       if (l.startsWith('zh') && (l.includes('hant') || l.endsWith('-tw') || l.endsWith('-hk') || l.endsWith('-mo'))) return 'zh-Hant';
       if (l.startsWith('en')) return 'en';
     }
